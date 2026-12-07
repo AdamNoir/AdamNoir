@@ -1,6 +1,4 @@
 
-
-
 ```bash
 $ whoami
 > Adam Noir
@@ -23,43 +21,53 @@ Skills:
 Learning:
   └─ Angular, Kubernets
 ```
-
 <br/>
 
+
+### ✨ Featured Work
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center"><a href="https://github.com/AdamNoir/astro-cosplay-blog">AstroJS Y2K Website</a></h4>
+      <p align="center">
+        <img src="./assets/img-1.jpeg" width="100%" alt="Preview Y2K" />
+      </p>
+      <p>A blog for the cosplayer I'm dating. It includes events and a photo gallery.</p>
+      <p><b>Tech:</b> AstroJS • CSS • TypeScript</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="center"><a href="https://github.com/ivan-microservices-lab/nestjs-client-gatway">NestJS Orders Microservice</a></h4>
+      <p align="center">
+        <img src="./assets/img-2.jpeg" width="100%" alt="Preview FIME Blog" />
+      </p>
+      <p>Order and product microservices using NATS</p>
+      <p><b>Tech:</b> NestJs • Docker • NATS • Postgresql</p>
+    </td>
+  </tr>
+</table>
+
+### 📂 Projects
+
 <details open>
-  <summary><strong>I'm working on</strong></summary>
-  <br />
-  <table width="100%">
-    <tr>
-      <td valign="top" width="50%">
-        <ul>
-          <li>
-            <a href="https://github.com/AdamNoir/website.git" target="_blank"><strong>My Portfolio</strong></a><br>
-            ↳ <i>A minimalist website built in AstroJS.</i>
-          </li>
-        </ul>
-      </td>
-      <td valign="top" width="50%">
-        <ul>
-          <li>
-            <a href="https://github.com/AdamNoir/blueberry-icecherry_y2k-blog" target="_blank"><strong>Y2K Website</strong></a><br>
-            ↳ <i>Y2k style website for a cosplayer</i>
-          </li>
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <td valign="top" width="50%">
-        <ul>
-          <li>
-            <a href="https://github.com/AdamNoir/fime-blog" target="_blank"><strong>FIME Blog</strong></a><br>
-            ↳ <i>Blog created for the creative writing classes I teach.</i>
-          </li>
-        </ul>
-      </td>
-    </tr>
-  </table>
+  <summary><b>⚙️ Backend & APIs</b></summary>
+  <br>
+  <ul>
+    <li><b><a href="https://github.com/AdamNoir/nestjs-products-api">Products API</a></b> — Descripción breve de lo que resuelve. <code>NestJS</code> <code>Docker</code> <code>Postgresql</code></li>
+    <li><b><a href="https://github.com/AdamNoir/fastapi-shipments-api">Shippments API</a></b> — Descripción breve de lo que resuelve. <code>FastAPI</code> <code>Python</code></li>
+  </ul>
 </details>
+
+<details open>
+  <summary><b>🎨 Web & Frontend</b></summary>
+  <br>
+  <ul>
+    <li><b><a href="https://github.com/AdamNoir/astro-portfolio">Portfolio</a></b> — My personal portfolio template. Includes a blog and a list of projects. <code>AstroJS</code></li>
+    <li><b><a href="https://github.com/AdamNoir/astro-creative-writing-blog">FIME Blog</a></b> — Blog for the creative writing classes I teach at the university. <code>AstroJS</code></li>
+    <li><b><a href="https://github.com/AdamNoir/static-websites">Static Websites</a></b> — A collection of clean, responsive static web templates. <code>HTML</code> <code>CSS</code></li>
+  </ul>
+</details>
+
+
 
 ## Tech Stack
 
