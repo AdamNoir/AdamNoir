@@ -30,7 +30,7 @@ Learning:
     <td width="50%" valign="top">
       <h4 align="center"><a href="https://github.com/AdamNoir/astro-cosplay-blog">AstroJS Y2K Website</a></h4>
       <p align="center">
-        <img src="./assets/img-1.jpeg" width="100%" alt="Preview Y2K" />
+        <img src="./assets/banner01.jpeg" width="100%" alt="Preview Y2K" />
       </p>
       <p>A blog for the cosplayer I'm dating. It includes events and a photo gallery.</p>
       <p><b>Tech:</b> AstroJS • CSS • TypeScript</p>
@@ -38,7 +38,7 @@ Learning:
     <td width="50%" valign="top">
       <h4 align="center"><a href="https://github.com/ivan-microservices-lab/nestjs-client-gatway">NestJS Orders Microservice</a></h4>
       <p align="center">
-        <img src="./assets/img-2.jpeg" width="100%" alt="Preview FIME Blog" />
+        <img src="./assets/banner02.jpeg" width="100%" alt="Preview FIME Blog" />
       </p>
       <p>Order and product microservices using NATS</p>
       <p><b>Tech:</b> NestJs • Docker • NATS • Postgresql</p>
